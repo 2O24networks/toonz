@@ -1,11 +1,11 @@
-@charset "utf-8";
-/* CSS Document */
-
-
-.videotest {
-	width: 640px;
-	height: 480px;
+.element{
+    
+	width: 960px;
+	height: 618px;
+    background-color: 000000;
 }
 
-
+body {
+	background-color: #cc0066;
+}
 
