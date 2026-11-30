@@ -13,8 +13,6 @@ th, td, tr, table {
 .header {
 	height: 215px;
 	width: 1024px;
-	background-color: #FFFFFF;
-
 }
 
 .aside {
@@ -22,14 +20,12 @@ th, td, tr, table {
 	float: left;
 	width: 260px;
 	height: 480px;
-	overflow: visible;
 }
 
 .article {
 	width: 504px;
 	height: 480px;
 	float: left;
-	background-color: #330099;
 }
 
 .footer {
